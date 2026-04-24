@@ -17,6 +17,7 @@ class AnalyticsFragment : Fragment() {
     private val name = "zura"
     private val lastName = "iakobishvili"
     private val birthDate = 6
+    //ინგლისური ასოების გამო გვარში 11ის ნაცვლად 12 სიმბოლო იქნება(sh)
     private val kValue = (name.length + lastName.length) / birthDate.toDouble()
     private val wealthManager = WealthManager(kValue)
 
