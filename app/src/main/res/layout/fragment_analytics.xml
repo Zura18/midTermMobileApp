@@ -6,21 +6,21 @@
     android:padding="20dp">
 
     <TextView
-        android:id="@+id/zi_tv_result"
+        android:id="@+id/zi_li_tv_result"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:gravity="center"
         android:text="შედეგი აქ გამოჩნდება"
         android:textSize="22sp"
         android:textStyle="bold"
-        app:layout_constraintBottom_toTopOf="@id/zi_btn_go_to_profile_from_analytics"
+        app:layout_constraintBottom_toTopOf="@id/zi_li_btn_go_to_profile_from_analytics"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_chainStyle="packed" />
 
     <Button
-        android:id="@+id/zi_btn_go_to_profile_from_analytics"
+        android:id="@+id/zi_li_btn_go_to_profile_from_analytics"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
@@ -29,6 +29,6 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/zi_tv_result" />
+        app:layout_constraintTop_toBottomOf="@id/zi_li_tv_result" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

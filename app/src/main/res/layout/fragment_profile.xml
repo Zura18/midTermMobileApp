@@ -6,7 +6,7 @@
     android:padding="20dp">
 
     <TextView
-        android:id="@+id/zi_tv_profile_info"
+        android:id="@+id/zi_li_tv_profile_info"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="პროფილი\n\nსახელი: ზურაბი\nგვარი: იაკობიშვილი\nდაბადების რიცხვი: 6"

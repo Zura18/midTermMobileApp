@@ -7,14 +7,14 @@
     android:layout_height="match_parent">
 
     <androidx.viewpager2.widget.ViewPager2
-        android:id="@+id/zi_view_pager"
+        android:id="@+id/zi_li_view_pager"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        app:layout_constraintBottom_toTopOf="@id/zi_tab_layout"
+        app:layout_constraintBottom_toTopOf="@id/zi_li_tab_layout"
         app:layout_constraintTop_toTopOf="parent" />
 
     <com.google.android.material.tabs.TabLayout
-        android:id="@+id/zi_tab_layout"
+        android:id="@+id/zi_li_tab_layout"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         app:layout_constraintBottom_toBottomOf="parent" />

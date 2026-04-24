@@ -11,7 +11,7 @@ import com.google.android.material.tabs.TabLayoutMediator
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
-    private val lastName = "ziakobishvili"
+    private val lastName = "iakobishvili"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -19,13 +19,13 @@ class MainActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         // ორიენტაციის განსაზღვრა გვარის მიხედვით
-        binding.ziViewPager.orientation = if (startsWithVowel(lastName)) {
+        binding.ziLiViewPager.orientation = if (startsWithVowel(lastName)) {
             ViewPager2.ORIENTATION_HORIZONTAL
         } else {
             ViewPager2.ORIENTATION_VERTICAL
         }
 
-        binding.ziViewPager.adapter = object : FragmentStateAdapter(this) {
+        binding.ziLiViewPager.adapter = object : FragmentStateAdapter(this) {
             override fun getItemCount(): Int = 3
 
             override fun createFragment(position: Int): Fragment {
@@ -37,7 +37,7 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
-        TabLayoutMediator(binding.ziTabLayout, binding.ziViewPager) { tab, position ->
+        TabLayoutMediator(binding.ziLiTabLayout, binding.ziLiViewPager) { tab, position ->
             tab.text = when (position) {
                 0 -> "Input"
                 1 -> "Analytics"

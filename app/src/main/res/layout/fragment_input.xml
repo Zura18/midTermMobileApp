@@ -6,7 +6,7 @@
     android:padding="20dp">
 
     <EditText
-        android:id="@+id/zi_et_income"
+        android:id="@+id/zi_li_et_income"
         android:layout_width="match_parent"
         android:layout_height="56dp"
         android:layout_marginTop="50dp"
@@ -18,7 +18,7 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <EditText
-        android:id="@+id/zi_et_expenses"
+        android:id="@+id/zi_li_et_expenses"
         android:layout_width="match_parent"
         android:layout_height="56dp"
         android:layout_marginTop="16dp"
@@ -27,16 +27,16 @@
         android:inputType="numberDecimal"
         android:paddingStart="16dp"
         android:paddingEnd="16dp"
-        app:layout_constraintTop_toBottomOf="@id/zi_et_income" />
+        app:layout_constraintTop_toBottomOf="@id/zi_li_et_income" />
 
     <Button
-        android:id="@+id/zi_btn_save"
+        android:id="@+id/zi_li_btn_save"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
         android:text="შენახვა"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/zi_et_expenses" />
+        app:layout_constraintTop_toBottomOf="@id/zi_li_et_expenses" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

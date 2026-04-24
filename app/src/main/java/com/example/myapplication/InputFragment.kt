@@ -27,22 +27,21 @@ class InputFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        binding.ziBtnSave.setOnClickListener {
-            val incomeStr = binding.ziEtIncome.text.toString()
-            val expensesStr = binding.ziEtExpenses.text.toString()
+        binding.ziLiBtnSave.setOnClickListener {
+            val incomeStr = binding.ziLiEtIncome.text.toString()
+            val expensesStr = binding.ziLiEtExpenses.text.toString()
 
             var hasError = false
             if (incomeStr.isEmpty()) {
-                binding.ziEtIncome.error = "შეიყვანეთ შემოსავალი"
+                binding.ziLiEtIncome.error = "შეიყვანეთ შემოსავალი"
                 hasError = true
             }
             if (expensesStr.isEmpty()) {
-                binding.ziEtExpenses.error = "შეიყვანეთ ხარჯი"
+                binding.ziLiEtExpenses.error = "შეიყვანეთ ხარჯი"
                 hasError = true
             }
 
             if (!hasError) {
-                // მონაცემების გაგზავნა Fragment Result API-თ
                 val result = Bundle().apply {
                     putDouble("income", incomeStr.toDouble())
                     putDouble("expenses", expensesStr.toDouble())
@@ -51,7 +50,7 @@ class InputFragment : Fragment() {
                 
                 Toast.makeText(requireContext(), "მონაცემები გაიგზავნა!", Toast.LENGTH_SHORT).show()
                 
-                val viewPager = activity?.findViewById<ViewPager2>(R.id.zi_view_pager)
+                val viewPager = activity?.findViewById<ViewPager2>(R.id.zi_li_view_pager)
                 viewPager?.currentItem = 1
             }
         }

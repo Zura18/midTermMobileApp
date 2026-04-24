@@ -39,12 +39,12 @@ class AnalyticsFragment : Fragment() {
             val savings = wealthManager.calculateSavings(income, expenses)
             val savingsFormatted = String.format("%.2f", savings)
             
-            binding.ziTvResult.text = "შემოსავალი: $income $\nხარჯები: $expenses $\n\nK კოეფიციენტი: $kValue\n" +
+            binding.ziLiTvResult.text = "შემოსავალი: $income $\nხარჯები: $expenses $\n\nK კოეფიციენტი: $kValue\n" +
                     "საბოლოო დანაზოგი:\n$savingsFormatted $"
         }
 
-        binding.ziBtnGoToProfileFromAnalytics.setOnClickListener {
-            val viewPager = activity?.findViewById<ViewPager2>(R.id.zi_view_pager)
+        binding.ziLiBtnGoToProfileFromAnalytics.setOnClickListener {
+            val viewPager = activity?.findViewById<ViewPager2>(R.id.zi_li_view_pager)
             viewPager?.currentItem = 2
         }
     }
